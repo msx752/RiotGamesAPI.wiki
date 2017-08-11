@@ -1,0 +1,1 @@
+documentation https://riotgamesapi.readme.io/docs
